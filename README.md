@@ -41,44 +41,33 @@ python chatbot_terminal.py
 streamlit run chatbot_streamlit.py
 ```
 
-🚀 Use Cases
+🚀 **Use Cases**:
+
 Offline AI assistant for students
-
 AI chatbot for learning & experimentation
-
 Private conversational AI (no data leakage)
-
 College mini project / internship submission
-
 Demo project for understanding LLMs
 
-🎯 Project Objectives
+🎯 **Project Objectives**:
+
 To understand how Large Language Models work locally
-
 To build an AI chatbot without cloud dependency
-
 To explore REST-based communication with LLMs
-
 To create a beginner-friendly AI project using Python
 
-🧠 Learning Outcomes
+🧠 **Learning Outcomes**:
+
 By working on this project, you will learn:
-
 How to run LLMs locally using Ollama
-
 How Python interacts with REST APIs
-
 Basics of prompt-based AI interaction
-
 How to build AI projects without paid APIs
-
 Structuring real-world AI applications
 
-🔐 Privacy & Security
+🔐 **Privacy & Security**:
+
 All data is processed locally on the user’s machine
-
 No messages are sent to external servers
-
 No API keys or authentication required
-
 Ensures complete data privacy
